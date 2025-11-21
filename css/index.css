@@ -1,0 +1,370 @@
+/* Gloabl */
+body {
+    margin: 0;
+}
+
+img {
+    width: 100%;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.lines {
+    position: relative;
+    border-bottom: solid 1px #ff305b;
+    margin: 0 auto;
+    padding-bottom: 10px;
+    width: fit-content;
+    margin-bottom: 50px;
+}
+
+.lines::after {
+    content: "";
+    position: absolute;
+    width: 50%;
+    height: 20px;
+    border-block: solid 1px #ff305b;
+    top: calc(100% - 11px);
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+
+#nav {
+    position: fixed;
+    z-index: 999;
+    width: 100%;
+    background-color: #333333;
+}
+
+#nav .logo h2 {
+    margin: 0;
+    color: #ff305b;
+}
+
+#nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#nav .links ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+#nav .links ul a {
+    color: #fff;
+    text-decoration: none;
+    transition: all .3s;
+}
+
+#nav .links ul a:hover {
+    color: #ff305b;
+
+}
+
+#home {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, .7)), url(../imgs/hero\ img.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+#home .container {
+
+    height: 100%;
+    color: #fff;
+    /* background-color: teal; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#home .container h3 {
+    margin: 0;
+}
+
+#home .container .content {
+    text-align: center;
+    /* background-color: red; */
+}
+
+#home .container .content h1 {
+    text-transform: uppercase;
+}
+
+#home .container .content h4 {
+    text-transform: capitalize;
+}
+
+#home .container .content h4::after {
+    content: " Designer  |";
+    animation: typing 3s infinite alternate;
+    -webkit-animation: typing 3s infinite alternate;
+}
+
+@keyframes typing {
+    5% {
+        content: " Designer  |";
+    }
+
+    10% {
+        content: " Designer |";
+    }
+
+    15% {
+        content: " Designer|";
+    }
+
+    20% {
+        content: " Designe|";
+    }
+
+    25% {
+        content: " Design|";
+    }
+
+    30% {
+        content: " Desig|";
+    }
+
+    35% {
+        content: " Desi|";
+    }
+
+    40% {
+        content: " Des|";
+    }
+
+    45% {
+        content: " De|";
+    }
+
+    50% {
+        content: " D|";
+    }
+
+    55% {
+        content: " |";
+    }
+
+    60% {
+        content: " D|";
+    }
+
+    65% {
+        content: " De|";
+    }
+
+    70% {
+        content: " Dev|";
+    }
+
+    75% {
+        content: " Deve|";
+    }
+
+    80% {
+        content: " Devel|";
+    }
+
+    85% {
+        content: " Develo|";
+    }
+
+    90% {
+        content: " Develop|";
+    }
+
+    95% {
+        content: " Develope|";
+    }
+
+    100% {
+        content: " Developer|";
+    }
+}
+
+#about {
+    padding-block: 50px;
+}
+
+#about .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+#about .image {
+    width: 45%;
+}
+
+#about .image .box {
+    width: 50%;
+    margin-left: auto;
+    border-radius: 5px;
+    border: solid 10px #333;
+}
+
+#about .image .box .boxLayer {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#about .boxLayer .layer {
+    position: absolute;
+    background-color: rgba(0, 0, 0, .2);
+    top: 120%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    transition: all .3s;
+    -webkit-transition: all .3s;
+    -moz-transition: all .3s;
+    -ms-transition: all .3s;
+    -o-transition: all .3s;
+}
+
+#about .boxLayer:hover .layer {
+    top: 0;
+}
+
+#about .boxLayer .layer i {
+    color: #fff;
+    transition: all .2s;
+    -webkit-transition: all .2s;
+    -moz-transition: all .2s;
+    -ms-transition: all .2s;
+    -o-transition: all .2s;
+}
+
+#about .boxLayer .layer i:hover {
+    color: #ff305b;
+}
+
+#about .content {
+    font-family: "Roboto", sans-serif;
+
+    width: 50%;
+}
+
+#about .content h2::before {
+    content: "I ";
+    color: #ff305b;
+}
+
+#about .content p {
+    line-height: 25px;
+    padding-bottom: 10px;
+    border-bottom: dashed 2px #333;
+}
+
+#about .content ul {
+    display: flex;
+    row-gap: 20px;
+    flex-wrap: wrap;
+    padding-left: 0;
+    list-style: none;
+}
+
+#about .content ul li {
+    width: 50%;
+}
+
+#about .content ul span {
+    font-weight: 600;
+}
+
+#about .content button {
+    padding: 10px 15px;
+    background-color: #ff305b;
+    color: #fff;
+    border: 0;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+
+#about .content button:hover {
+    background-color: rgb(210, 131, 66);
+}
+
+#feedback {
+    padding-block: 50px;
+}
+
+#feedback .container {
+    /* text-align: center; */
+    /* background-color: teal; */
+}
+
+#feedback h2 {}
+
+#feedback .userFeedback {
+    overflow: hidden;
+    border-radius: 5px;
+    width: 60%;
+    margin: auto;
+    background-color: gray;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+
+#feedback .userFeedback .userImg {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    width: 25%;
+    position: relative;
+}
+#feedback .userFeedback .userImg::after{
+    content: "";
+    position: absolute;
+    width: 340px;
+    height: 150px;
+    background-color: #ff305b;
+    top: -20%;
+    transform: rotate(135deg);
+    -webkit-transform: rotate(135deg);
+    -moz-transform: rotate(135deg);
+    -ms-transform: rotate(135deg);
+    -o-transform: rotate(135deg);
+}
+#feedback .userFeedback .userImg img{
+    position: relative;
+    
+    z-index: 3;
+    width: 100%;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+#feedback .userFeedback .content {
+    /* width: 65%; */
+}
